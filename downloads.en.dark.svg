@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="343 installs" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="351 installs" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
 <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FAE8B" stop-opacity="0.32"/><stop offset="1" stop-color="#8FAE8B" stop-opacity="0"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#161A16" stroke="#2C322C"/>
-<text x="32" y="80" fill="#F5F3EC"><tspan font-size="56" font-weight="700" letter-spacing="-1">343</tspan><tspan dx="12" font-size="22" font-weight="600">installs</tspan></text>
-<text x="32" y="110" font-size="14" fill="#A9AFA7">not counting over-the-air updates · updated Dec 5 2026</text>
+<text x="32" y="80" fill="#F5F3EC"><tspan font-size="56" font-weight="700" letter-spacing="-1">351</tspan><tspan dx="12" font-size="22" font-weight="600">installs</tspan></text>
+<text x="32" y="110" font-size="14" fill="#A9AFA7">not counting over-the-air updates · updated Dec 6 2026</text>
 <rect x="504" y="32" width="264" height="32" rx="16" fill="#202620"/>
 <line x1="520" y1="48" x2="540" y2="48" stroke="#8FAE8B" stroke-width="3" stroke-linecap="round"/>
 <text x="550" y="53" font-size="13" fill="#A9AFA7">installs</text>
-<text x="752" y="53" font-size="14" font-weight="700" text-anchor="end" fill="#F5F3EC">343</text>
+<text x="752" y="53" font-size="14" font-weight="700" text-anchor="end" fill="#F5F3EC">351</text>
 <rect x="504" y="72" width="264" height="32" rx="16" fill="#202620"/>
 <line x1="520" y1="88" x2="540" y2="88" stroke="#A9AFA7" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
 <text x="550" y="93" font-size="13" fill="#A9AFA7">over-the-air updates</text>
-<text x="752" y="93" font-size="14" font-weight="700" text-anchor="end" fill="#F5F3EC">120</text>
+<text x="752" y="93" font-size="14" font-weight="700" text-anchor="end" fill="#F5F3EC">121</text>
 <line x1="64" y1="312.0" x2="768" y2="312.0" stroke="#2C322C" stroke-width="1"/>
 <text x="50" y="316.0" font-size="12" text-anchor="end" fill="#A9AFA7">0</text>
 <line x1="64" y1="270.0" x2="768" y2="270.0" stroke="#2C322C" stroke-width="1" stroke-dasharray="2 6"/>
@@ -22,12 +22,12 @@
 <line x1="64" y1="144.0" x2="768" y2="144.0" stroke="#2C322C" stroke-width="1" stroke-dasharray="2 6"/>
 <text x="50" y="148.0" font-size="12" text-anchor="end" fill="#A9AFA7">400</text>
 <text x="64.0" y="338" font-size="12" text-anchor="start" fill="#A9AFA7">Oct 19</text>
-<text x="408.5" y="338" font-size="12" text-anchor="middle" fill="#A9AFA7">Nov 11</text>
-<text x="768.0" y="338" font-size="12" text-anchor="end" fill="#A9AFA7">Dec 5</text>
-<polygon points="64.0,312.0 64.0,308.6 79.0,306.5 94.0,305.3 108.9,302.3 123.9,291.8 138.9,287.2 153.9,278.4 168.9,273.8 183.8,268.3 198.8,266.2 213.8,264.1 228.8,264.1 243.7,258.7 258.7,257.4 273.7,255.3 288.7,253.6 303.7,249.4 318.6,247.3 333.6,245.2 348.6,244.8 363.6,244.4 378.6,243.5 393.5,242.7 408.5,241.0 423.5,237.2 438.5,234.7 453.4,233.5 468.4,231.4 483.4,225.9 498.4,221.7 513.4,219.2 528.3,216.2 543.3,214.6 558.3,212.9 573.3,210.8 588.3,202.0 603.2,199.0 618.2,196.1 633.2,191.9 648.2,188.5 663.1,186.8 678.1,184.3 693.1,180.1 708.1,177.6 738.0,174.2 753.0,173.0 768.0,167.9 768.0,312.0" fill="url(#area)"/>
-<polyline points="64.0,309.9 79.0,308.6 94.0,305.3 108.9,301.1 123.9,299.4 138.9,296.5 153.9,295.2 168.9,293.9 183.8,290.2 198.8,289.3 213.8,278.8 228.8,275.0 243.7,272.5 258.7,271.7 273.7,270.8 288.7,270.8 303.7,269.6 318.6,269.6 333.6,268.7 348.6,268.3 363.6,265.8 378.6,265.4 393.5,265.4 408.5,265.4 423.5,265.4 438.5,265.0 453.4,265.0 468.4,264.5 483.4,264.5 498.4,264.5 513.4,264.1 528.3,264.1 543.3,263.7 558.3,262.9 573.3,262.9 588.3,262.0 603.2,262.0 618.2,262.0 633.2,262.0 648.2,261.6 663.1,261.6 678.1,261.6 693.1,261.6 708.1,261.6 738.0,261.6 753.0,261.6 768.0,261.6" fill="none" stroke="#A9AFA7" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round"/>
-<polyline points="64.0,308.6 79.0,306.5 94.0,305.3 108.9,302.3 123.9,291.8 138.9,287.2 153.9,278.4 168.9,273.8 183.8,268.3 198.8,266.2 213.8,264.1 228.8,264.1 243.7,258.7 258.7,257.4 273.7,255.3 288.7,253.6 303.7,249.4 318.6,247.3 333.6,245.2 348.6,244.8 363.6,244.4 378.6,243.5 393.5,242.7 408.5,241.0 423.5,237.2 438.5,234.7 453.4,233.5 468.4,231.4 483.4,225.9 498.4,221.7 513.4,219.2 528.3,216.2 543.3,214.6 558.3,212.9 573.3,210.8 588.3,202.0 603.2,199.0 618.2,196.1 633.2,191.9 648.2,188.5 663.1,186.8 678.1,184.3 693.1,180.1 708.1,177.6 738.0,174.2 753.0,173.0 768.0,167.9" fill="none" stroke="#8FAE8B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="768.0" cy="261.6" r="4" fill="#A9AFA7" stroke="#161A16" stroke-width="2"/>
-<circle cx="768.0" cy="167.9" r="11" fill="#8FAE8B" fill-opacity="0.2"/>
-<circle cx="768.0" cy="167.9" r="5.5" fill="#8FAE8B" stroke="#161A16" stroke-width="2"/>
+<text x="416.0" y="338" font-size="12" text-anchor="middle" fill="#A9AFA7">Nov 12</text>
+<text x="768.0" y="338" font-size="12" text-anchor="end" fill="#A9AFA7">Dec 6</text>
+<polygon points="64.0,312.0 64.0,308.6 78.7,306.5 93.3,305.3 108.0,302.3 122.7,291.8 137.3,287.2 152.0,278.4 166.7,273.8 181.3,268.3 196.0,266.2 210.7,264.1 225.3,264.1 240.0,258.7 254.7,257.4 269.3,255.3 284.0,253.6 298.7,249.4 313.3,247.3 328.0,245.2 342.7,244.8 357.3,244.4 372.0,243.5 386.7,242.7 401.3,241.0 416.0,237.2 430.7,234.7 445.3,233.5 460.0,231.4 474.7,225.9 489.3,221.7 504.0,219.2 518.7,216.2 533.3,214.6 548.0,212.9 562.7,210.8 577.3,202.0 592.0,199.0 606.7,196.1 621.3,191.9 636.0,188.5 650.7,186.8 665.3,184.3 680.0,180.1 694.7,177.6 724.0,174.2 738.7,173.0 753.3,167.9 768.0,164.6 768.0,312.0" fill="url(#area)"/>
+<polyline points="64.0,309.9 78.7,308.6 93.3,305.3 108.0,301.1 122.7,299.4 137.3,296.5 152.0,295.2 166.7,293.9 181.3,290.2 196.0,289.3 210.7,278.8 225.3,275.0 240.0,272.5 254.7,271.7 269.3,270.8 284.0,270.8 298.7,269.6 313.3,269.6 328.0,268.7 342.7,268.3 357.3,265.8 372.0,265.4 386.7,265.4 401.3,265.4 416.0,265.4 430.7,265.0 445.3,265.0 460.0,264.5 474.7,264.5 489.3,264.5 504.0,264.1 518.7,264.1 533.3,263.7 548.0,262.9 562.7,262.9 577.3,262.0 592.0,262.0 606.7,262.0 621.3,262.0 636.0,261.6 650.7,261.6 665.3,261.6 680.0,261.6 694.7,261.6 724.0,261.6 738.7,261.6 753.3,261.6 768.0,261.2" fill="none" stroke="#A9AFA7" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<polyline points="64.0,308.6 78.7,306.5 93.3,305.3 108.0,302.3 122.7,291.8 137.3,287.2 152.0,278.4 166.7,273.8 181.3,268.3 196.0,266.2 210.7,264.1 225.3,264.1 240.0,258.7 254.7,257.4 269.3,255.3 284.0,253.6 298.7,249.4 313.3,247.3 328.0,245.2 342.7,244.8 357.3,244.4 372.0,243.5 386.7,242.7 401.3,241.0 416.0,237.2 430.7,234.7 445.3,233.5 460.0,231.4 474.7,225.9 489.3,221.7 504.0,219.2 518.7,216.2 533.3,214.6 548.0,212.9 562.7,210.8 577.3,202.0 592.0,199.0 606.7,196.1 621.3,191.9 636.0,188.5 650.7,186.8 665.3,184.3 680.0,180.1 694.7,177.6 724.0,174.2 738.7,173.0 753.3,167.9 768.0,164.6" fill="none" stroke="#8FAE8B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="768.0" cy="261.2" r="4" fill="#A9AFA7" stroke="#161A16" stroke-width="2"/>
+<circle cx="768.0" cy="164.6" r="11" fill="#8FAE8B" fill-opacity="0.2"/>
+<circle cx="768.0" cy="164.6" r="5.5" fill="#8FAE8B" stroke="#161A16" stroke-width="2"/>
 </svg>
